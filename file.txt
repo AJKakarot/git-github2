@@ -15,3 +15,20 @@ git checkout -b feature-login.
 Option 1: Rename master → main (Recommended)
 git branch -m master main
 git push -u origin main
+
+
+❌ What Was Happening Before
+
+You were on:
+
+feature-login (local)
+
+
+But Git had no idea if you meant:
+
+origin/feature-login ?
+origin/main ?
+origin/master ?
+
+
+So Git says:
