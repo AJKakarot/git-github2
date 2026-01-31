@@ -1,0 +1,34 @@
+print("hello dosto python me apka swagat hai")
+print("hello friends, welcome to python")   
+
+
+git branch
+Step 2: Create a new branch
+git branch feature-login
+Step 3: Switch to that branch
+git checkout feature-login
+✅ Shortcut (create + switch):
+
+git checkout -b feature-login. 
+
+
+Option 1: Rename master → main (Recommended)
+git branch -m master main
+git push -u origin main
+
+
+❌ What Was Happening Before
+
+You were on:
+
+feature-login (local)
+
+
+But Git had no idea if you meant:
+
+origin/feature-login ?
+origin/main ?
+origin/master ?
+
+
+So Git says:
