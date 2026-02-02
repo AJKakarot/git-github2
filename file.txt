@@ -21,7 +21,7 @@ git push -u origin main
 
 You were on:
 
-feature-login (local)
+feature-login 
 
 
 But Git had no idea if you meant:
